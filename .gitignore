@@ -1,0 +1,7 @@
+.reports/
+.agent-artifacts/
+.plans/
+.examples/
+__pycache__/
+
+TODO.md
