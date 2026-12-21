@@ -157,7 +157,7 @@ class SharedTests(unittest.TestCase):
                 "settings": common.Response(200, {"subscription_tier_display": "SuperGrok Heavy"}),
                 "daily-cloudcode-pa.googleapis.com": common.Response(200, load("antigravity_usage.json")),
                 "api.z.ai": common.Response(200, load("zai_quota.json")),
-                "api.mistral.ai": common.Response(200, {"monthly_budget": 100.0, "credit_balance": 50.0, "plan_name": "Pro", "data": [{"total_cost": 25.0}, {"total_cost": 15.0}]}),
+                "api.mistral.ai": common.Response(200, {"plan_name": "INDIVIDUAL", "vibe_budget": {"usage_percentage": 2.0, "initial_budget": 150.0, "reset_at": "2027-01-01T00:00:00Z"}, "api_budget": {"usage_percentage": 46.5, "initial_budget": 15.0, "reset_at": "2027-01-01T00:00:00Z"}}),
             }
 
             def router(method, url, hosts, headers, body=None, error_body=False):
